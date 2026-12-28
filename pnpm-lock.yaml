@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@dev-dga/css':
-        specifier: ^1.9.0
-        version: 1.9.0
+        specifier: ^1.9.1
+        version: 1.9.1
       '@dev-dga/react':
-        specifier: ^1.9.0
-        version: 1.9.0(@dev-dga/css@1.9.0)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^1.9.1
+        version: 1.9.1(@dev-dga/css@1.9.1)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@dev-dga/tokens':
-        specifier: ^1.9.0
-        version: 1.9.0
+        specifier: ^1.9.1
+        version: 1.9.1
       '@fontsource/ibm-plex-sans-arabic':
         specifier: ^5.3.0
         version: 5.3.0
@@ -154,20 +154,20 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@dev-dga/css@1.9.0':
-    resolution: {integrity: sha512-EHlyTHIGef4JbEu3hdFctj1xQLwZAIoM6YXcYd6gyR/Iqdu9a/4i5mhYDcQY9MiAwVZ01DGLaZ6AkC2JJoXMFw==}
+  '@dev-dga/css@1.9.1':
+    resolution: {integrity: sha512-UMJaq25oTkMIZvqC4+jzEYYXKodku2sh7x0+xzjlkbSRTE4440T9bUojxnofWHy+UNhoyZDWUebfmwHau80DqQ==}
     engines: {node: '>=20'}
 
-  '@dev-dga/react@1.9.0':
-    resolution: {integrity: sha512-+UmfV0McBgf2eArqbuycO/gc10NCPlrha2e5Ld5cx2Rcj/pL7tDKiUv5DyCbfYdDDyI2mZerziLDiSSA6Yh2hA==}
+  '@dev-dga/react@1.9.1':
+    resolution: {integrity: sha512-/paAa3rFOJs7u/vSejtTK9YzLAqectAMwTzXgvbmAIwiQZ5wY3pMsx0YkBP7gOyrY75m4R+vhoYfaXIzN1Nx6g==}
     engines: {node: '>=20'}
     peerDependencies:
-      '@dev-dga/css': 1.9.0
+      '@dev-dga/css': 1.9.1
       react: ^19.0.0
       react-dom: ^19.0.0
 
-  '@dev-dga/tokens@1.9.0':
-    resolution: {integrity: sha512-p0wb0NK3GPTVA1y+x/5kNgWNhj6vUOgBxOIyVY1shk6kkToH9RfN9zIXrdabOF2sgMcw1ihm8YepH01ORVlp5w==}
+  '@dev-dga/tokens@1.9.1':
+    resolution: {integrity: sha512-oeOR5JiYgDoObuJYEcHeZO59uwDvMqLcHiW+pvtNT5VoKzt+WKLBs8MVe3KCTcf8WBKtFPPTMUHvunPaOnJbwQ==}
     engines: {node: '>=20'}
 
   '@eslint-community/eslint-utils@4.10.1':
@@ -2127,12 +2127,12 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@dev-dga/css@1.9.0': {}
+  '@dev-dga/css@1.9.1': {}
 
-  '@dev-dga/react@1.9.0(@dev-dga/css@1.9.0)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@dev-dga/react@1.9.1(@dev-dga/css@1.9.1)(@types/react-dom@19.2.7(@types/react@19.2.18))(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@dev-dga/css': 1.9.0
-      '@dev-dga/tokens': 1.9.0
+      '@dev-dga/css': 1.9.1
+      '@dev-dga/tokens': 1.9.1
       '@internationalized/date': 3.12.4
       class-variance-authority: 0.7.1
       clsx: 2.1.1
@@ -2145,7 +2145,7 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@dev-dga/tokens@1.9.0': {}
+  '@dev-dga/tokens@1.9.1': {}
 
   '@eslint-community/eslint-utils@4.10.1(eslint@10.10.0(jiti@2.7.0))':
     dependencies:
