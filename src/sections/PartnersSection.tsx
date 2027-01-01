@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import {
   Card,
   Carousel,
@@ -13,8 +14,17 @@ import { fill } from '@/i18n/format';
 import { useCopy, useLocale } from '@/i18n/locale-context';
 import { pageCopy } from '@/i18n/pages/shared';
 import { SectionHead } from './SectionHead';
+import { SlidePeeks } from './SlidePeeks';
 
-export function PartnersSection() {
+function PartnerCard() {
+  return (
+    <Card className="h-[100px] items-center">
+      <PlatformLogo label={useCopy().partners.logo} size={32} layout="top" />
+    </Card>
+  );
+}
+
+export function PartnersSection({ icon }: { icon?: ReactNode }) {
   const c = useCopy().partners;
   const ui = pageCopy[useLocale().locale];
   const mobile = useIsMobile();
@@ -26,7 +36,7 @@ export function PartnersSection() {
   return (
     <section className="overflow-clip py-10" aria-labelledby="hp-partners-title">
       <div className="hp-container grid gap-8">
-        <SectionHead id="hp-partners-title" title={c.title} />
+        <SectionHead id="hp-partners-title" title={c.title} icon={icon} />
       </div>
       <div className="hp-container mt-8">
         <Carousel
@@ -53,12 +63,16 @@ export function PartnersSection() {
             {tiles.map((i) => (
               <CarouselSlide
                 key={i}
+                className="relative"
                 aria-roledescription={ui.slide}
                 aria-label={fill(ui.slideOf, { n: i + 1, m: tiles.length })}
               >
-                <Card className="h-[100px] items-center">
-                  <PlatformLogo label={c.logo} size={32} layout="top" />
-                </Card>
+                <PartnerCard />
+                {mobile && (
+                  <SlidePeeks index={i} count={tiles.length}>
+                    <PartnerCard />
+                  </SlidePeeks>
+                )}
               </CarouselSlide>
             ))}
           </CarouselViewport>

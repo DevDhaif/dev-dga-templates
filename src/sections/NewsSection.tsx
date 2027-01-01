@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import {
   Button,
   Card,
@@ -17,6 +18,7 @@ import type { Copy } from '@/i18n/copy';
 import { useCopy, useLocale } from '@/i18n/locale-context';
 import { pageCopy } from '@/i18n/pages/shared';
 import { SectionHead } from './SectionHead';
+import { SlidePeeks } from './SlidePeeks';
 
 function NewsCard({ card, mobile }: { card: Copy['news']['card']; mobile?: boolean }) {
   return (
@@ -35,7 +37,12 @@ function NewsCard({ card, mobile }: { card: Copy['news']['card']; mobile?: boole
   );
 }
 
-export function NewsSection() {
+interface NewsSectionProps {
+  icon?: ReactNode;
+  mobileDescription?: string;
+}
+
+export function NewsSection({ icon, mobileDescription }: NewsSectionProps) {
   const c = useCopy().news;
   const ui = pageCopy[useLocale().locale];
   const mobile = useIsMobile();
@@ -43,7 +50,8 @@ export function NewsSection() {
     <SectionHead
       id="hp-news-title"
       title={c.title}
-      description={c.description}
+      icon={icon}
+      description={(mobile && mobileDescription) || c.description}
       action={
         <Button variant="outline" size={mobile ? 'md' : 'lg'}>
           {c.viewAll}
@@ -74,10 +82,14 @@ export function NewsSection() {
               {cards.map((i) => (
                 <CarouselSlide
                   key={i}
+                  className="relative"
                   aria-roledescription={ui.slide}
                   aria-label={fill(ui.slideOf, { n: i + 1, m: cards.length })}
                 >
                   <NewsCard card={c.card} mobile />
+                  <SlidePeeks index={i} count={cards.length}>
+                    <NewsCard card={c.card} mobile />
+                  </SlidePeeks>
                 </CarouselSlide>
               ))}
             </CarouselViewport>

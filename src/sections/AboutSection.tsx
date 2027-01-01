@@ -1,3 +1,4 @@
+import type { ComponentType, ReactNode, SVGProps } from 'react';
 import { Button, Card, CardHeader, CardIcon } from '@dev-dga/react';
 import { UserGroupIcon } from '@/assets/dga-icons';
 import { PlantIcon, PlusIcon, StarIcon } from '@/assets/icons';
@@ -5,9 +6,13 @@ import { useIsMobile } from '@/hooks/use-media-query';
 import { useCopy } from '@/i18n/locale-context';
 import { SectionHead } from './SectionHead';
 
-const ICONS = { users: UserGroupIcon, plus: PlusIcon, star: StarIcon, plant: PlantIcon } as const;
+interface AboutSectionProps {
+  icon?: ReactNode;
+  plusIcon?: ComponentType<SVGProps<SVGSVGElement>>;
+}
 
-export function AboutSection() {
+export function AboutSection({ icon, plusIcon = PlusIcon }: AboutSectionProps) {
+  const icons = { users: UserGroupIcon, plus: plusIcon, star: StarIcon, plant: PlantIcon };
   const c = useCopy().about;
   const mobile = useIsMobile();
   return (
@@ -16,6 +21,7 @@ export function AboutSection() {
         <SectionHead
           id="hp-about-title"
           title={c.title}
+          icon={icon}
           description={c.description}
           descriptionClassName="max-w-[964px]"
           action={
@@ -24,9 +30,9 @@ export function AboutSection() {
             </Button>
           }
         />
-        <ul className="flex list-none flex-wrap justify-center gap-8">
+        <ul className="flex list-none flex-wrap justify-center gap-8 rtl:flex-row-reverse">
           {c.stats.map((stat, i) => {
-            const Icon = ICONS[stat.icon as keyof typeof ICONS];
+            const Icon = icons[stat.icon as keyof typeof icons];
             return (
               <Card key={i} asChild variant="plain" align="center">
                 <li className="w-56 max-md:w-[139px]">
