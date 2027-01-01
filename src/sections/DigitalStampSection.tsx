@@ -3,8 +3,10 @@ import { useCopy } from '@/i18n/locale-context';
 
 export function DigitalStampSection() {
   const c = useCopy().stamp;
+  // data-nosnippet: sample text, so it must not reach search results.
   return (
     <DigitalStamp
+      data-nosnippet
       extension="gov.sa"
       aria-label={c.ariaLabel}
       statement={c.statement}

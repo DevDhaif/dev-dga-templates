@@ -20,5 +20,10 @@ export default defineConfig([
       globals: globals.browser,
     },
   },
+  // Build-time module, never hot-reloaded.
+  {
+    files: ['src/entry-server.tsx'],
+    rules: { 'react-refresh/only-export-components': 'off' },
+  },
   prettier,
 ]);

@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from 'react-router';
+import { Navigate, type RouteObject } from 'react-router';
 import { DEFAULT_LOCALE } from '@/i18n/locale';
 import { AboutPage } from '@/pages/about/AboutPage';
 import { ContactPage } from '@/pages/contact/ContactPage';
@@ -16,7 +16,7 @@ import { SitemapPage } from '@/pages/sitemap/SitemapPage';
 import { TemplatesPage } from '@/pages/templates/TemplatesPage';
 import { LocaleLayout } from './locale-layout';
 
-export const router = createBrowserRouter([
+export const routes: RouteObject[] = [
   { path: '/', element: <Navigate to={`/${DEFAULT_LOCALE}`} replace /> },
   {
     path: '/:locale',
@@ -43,4 +43,4 @@ export const router = createBrowserRouter([
       { path: '*', element: <NotFoundPage /> },
     ],
   },
-]);
+];

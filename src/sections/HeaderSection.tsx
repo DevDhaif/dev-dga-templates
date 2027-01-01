@@ -1,5 +1,5 @@
 import { Fragment, useId, useState } from 'react';
-import { Link as RouterLink } from 'react-router';
+import { Link as RouterLink, useLocation } from 'react-router';
 import {
   Button,
   Chip,
@@ -33,6 +33,7 @@ export function HeaderSection() {
   const c = useCopy();
   const { locale } = useLocale();
   const other = otherLocale(locale);
+  const otherPath = useLocation().pathname.replace(`/${locale}`, `/${other}`);
   const panelId = useId();
   const [panel, setPanel] = useState<Panel>(null);
   const [query, setQuery] = useState('');
@@ -85,7 +86,7 @@ export function HeaderSection() {
             {c.nav.search}
           </HeaderAction>
           <HeaderAction asChild icon={<TranslationIcon />}>
-            <RouterLink to={`/${other}/home`} lang={other} hrefLang={other}>
+            <RouterLink to={otherPath} lang={other} hrefLang={other}>
               {c.nav.language}
             </RouterLink>
           </HeaderAction>
@@ -183,7 +184,7 @@ export function HeaderSection() {
                   {c.nav.search}
                 </SlideoutMenuItem>
                 <SlideoutMenuItem asChild icon={<TranslationIcon />}>
-                  <RouterLink to={`/${other}/home`} lang={other} hrefLang={other}>
+                  <RouterLink to={otherPath} lang={other} hrefLang={other}>
                     {c.nav.language}
                   </RouterLink>
                 </SlideoutMenuItem>
