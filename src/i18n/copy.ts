@@ -12,7 +12,7 @@ const en = {
     logoLabel: 'Platform Logo',
   },
   stamp: {
-    statement: 'A government website registered with the Digital Government Authority.',
+    statement: 'Demo: the digital stamp of a registered government website appears here.',
     triggerLabel: 'How you know?',
     ariaLabel: 'Government website verification',
     domainPrefix: 'Official Saudi Government websites URL ends with ',
@@ -20,7 +20,7 @@ const en = {
       'Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa .',
     securityPrefix: 'Official Reliable websites use ',
     securityDescription: 'Ensure the website is using the HTTPS protocol.',
-    registrationLabel: 'Registered on Digital Government Authority:',
+    registrationLabel: 'Sample registration number:',
     registrationNumber: '20260905',
   },
   nav: {
@@ -286,6 +286,10 @@ const en = {
     description:
       'Government page templates built entirely from @dev-dga React components. Arabic first, RTL native, English mirror, light and dark. Pick one to open the live demo.',
     cta: 'View template',
+    credit:
+      'Design and photos: Digital Government Authority, Platforms Code files on Figma, adapted under',
+    creditNote:
+      'Logos belong to their owners. Independent demo. Not a government website, and not endorsed by the authority.',
     items: {
       home: {
         name: 'Home page',
@@ -401,7 +405,7 @@ const ar: Copy = {
     logoLabel: 'شعار المنصة',
   },
   stamp: {
-    statement: 'موقع حكومي مسجل لدى هيئة الحكومة الرقمية',
+    statement: 'عرض تجريبي: يظهر هنا الختم الرقمي للموقع الحكومي المسجل.',
     triggerLabel: 'كيف تتحقق؟',
     ariaLabel: 'التحقق من الموقع الحكومي',
     domainPrefix: 'روابط المواقع الحكومية السعودية الرسمية تنتهي بـ ',
@@ -409,7 +413,7 @@ const ar: Copy = {
       'الموقع الذي يتبع جهة حكومية رسمية في المملكة العربية السعودية ينتهي دائمًا بـ .gov.sa.',
     securityPrefix: 'المواقع الرسمية الموثوقة تستخدم بروتوكول ',
     securityDescription: 'تأكد من أن الموقع يستخدم بروتوكول HTTPS.',
-    registrationLabel: 'مسجل لدى هيئة الحكومة الرقمية برقم:',
+    registrationLabel: 'رقم تسجيل تجريبي:',
     registrationNumber: '20260905',
   },
   nav: {
@@ -669,6 +673,9 @@ const ar: Copy = {
     description:
       'قوالب صفحات حكومية مبنية بالكامل من مكوّنات @dev-dga لـ React. عربي أولًا، واتجاه من اليمين إلى اليسار، مع نسخة إنجليزية، ووضع فاتح وداكن. اختر قالبًا لعرضه.',
     cta: 'عرض القالب',
+    credit: 'التصميم والصور: هيئة الحكومة الرقمية، ملفات كود المنصات على Figma، مقتبسة برخصة',
+    creditNote:
+      'الشعارات ملك لأصحابها. عرض مستقل. هذا الموقع لا يتبع جهة حكومية، ولم تعتمده الهيئة.',
     items: {
       home: {
         name: 'الصفحة الرئيسية',

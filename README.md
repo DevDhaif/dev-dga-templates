@@ -1,9 +1,9 @@
 # dev-dga templates · قوالب كود المنصات
 
-The DGA Platforms Code page templates, built as React pages from
-[`@dev-dga`](https://dev-dga-hub.vercel.app) components and nothing else. Arabic (default) and
-English, RTL-native, light and dark. The first template is the **Home Page Template**; the Service
-Page and Form templates from the same Figma collection follow in this repo.
+DGA Platforms Code page templates in React: the home page, Saudi National Day, Saudi Founding Day in
+four designs, service, about, help, FAQ, contact, search, site map, content, form, and 404. Every page
+uses [`@dev-dga`](https://dev-dga-hub.vercel.app) components and nothing else, in Arabic and English,
+light and dark.
 
 **Live demo:** [dev-dga-templates.vercel.app](https://dev-dga-templates.vercel.app) ·
 **Component docs:** [dev-dga-hub.vercel.app](https://dev-dga-hub.vercel.app) ·
@@ -13,8 +13,20 @@ Page and Form templates from the same Figma collection follow in this repo.
 > Digital Government Authority (DGA). The copy, photo, and logo placeholders are the template's own
 > demo assets, reproduced as drawn, and every identifier shown is sample data.
 
-عرض توضيحي مستقل لقوالب كود المنصات، مبني بالكامل بمكوّنات `@dev-dga`. القالب الأول: الصفحة
-الرئيسية. عربي (افتراضي) وإنجليزي، بوضع فاتح وداكن. غير تابع لهيئة الحكومة الرقمية.
+## بالعربية
+
+<div dir="rtl">
+
+قوالب كود المنصات بـ React: الصفحة الرئيسية، واليوم الوطني، ويوم التأسيس بأربعة تصاميم، وصفحة الخدمة، وعن الجهة، والمساعدة، والأسئلة الشائعة، والتواصل، والبحث، وخريطة الموقع، والمحتوى، والنموذج، وصفحة 404. القوالب مجانية برخصة MIT، بالعربية والإنجليزية، وفي الوضعين الفاتح والداكن.
+
+- **المعاينة:** [كل القوالب](https://dev-dga-templates.vercel.app/ar)
+- **التشغيل على جهازك:** ثبّت الحزم بـ `pnpm install`، ثم شغّل `pnpm dev`.
+- **الاستخدام في منصتك:** انسخ الأقسام التي تحتاجها من `src/sections`، وغيّر النصوص والصور والشعار.
+- **المكونات:** من مكتبة [dev-dga](https://dev-dga-hub.vercel.app/ar).
+
+المشروع مستقل. هيئة الحكومة الرقمية لم تصدره ولم تعتمده، وكل الأرقام والشعارات فيه بيانات تجريبية.
+
+</div>
 
 <p>
   <img src="docs/screenshots/home-ar-desktop-light.jpg" width="49%" alt="The Arabic home page at 1440px in light mode: utility strip, header, hero, about, services, news, partners, and footer.">
@@ -59,22 +71,25 @@ pnpm install
 pnpm dev
 ```
 
-The dev server listens on `http://localhost:5173` and redirects to `/ar/home`. English is at
-`/en/home`.
+The dev server listens on `http://localhost:5173` and redirects to `/ar`. English is at `/en`.
 
 The following scripts are available:
 
-| Script              | Purpose                                      |
-| ------------------- | -------------------------------------------- |
-| `pnpm dev`          | Vite dev server                              |
-| `pnpm build`        | Type-check and production build into `dist/` |
-| `pnpm preview`      | Serve the production build locally           |
-| `pnpm typecheck`    | `tsc -b`                                     |
-| `pnpm lint`         | ESLint                                       |
-| `pnpm format:check` | Prettier                                     |
+| Script              | Purpose                                  |
+| ------------------- | ---------------------------------------- |
+| `pnpm dev`          | Vite dev server                          |
+| `pnpm build`        | Type-check, build, and prerender `dist/` |
+| `pnpm preview`      | Serve the production build locally       |
+| `pnpm typecheck`    | `tsc -b`                                 |
+| `pnpm lint`         | ESLint                                   |
+| `pnpm format:check` | Prettier                                 |
 
-To deploy, serve `dist/` as a static site with every path rewritten to `index.html`, because the
-locale routes are client-side.
+`pnpm build` writes one HTML file per page and locale, plus `404.html`, `robots.txt`, and
+`sitemap.xml`. Page titles and descriptions come from `src/app/page-meta.ts`. To add a page, add its
+route to `src/app/routes.tsx` and its entry to `src/app/templates.ts`.
+
+To deploy, serve `dist/` as a static site and redirect `/` to `/ar`, as `vercel.json` does. If you
+fork the repo, change `SITE_URL` in `scripts/prerender.mjs` to your domain.
 
 ## Sections
 
@@ -175,10 +190,19 @@ own.
 The code in this repo is licensed under the MIT license. See [LICENSE](LICENSE). The `@dev-dga`
 packages are also MIT and install from npm.
 
-The license doesn't cover the design or the demo assets. The Platforms Code design belongs to the
-DGA and is shared on Figma Community under Figma's community terms. The photo, the palm-and-swords
-logo placeholder, and the Year of AI mark belong to their owners and ship here only to reproduce the
-template as published.
+The license doesn't cover the design, photos, or marks. They come from the DGA's Figma files, adapted
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- [Home page](https://www.figma.com/community/file/1412792257811427893) and the other
+  [Platforms Code page templates](https://www.figma.com/@sdga)
+- [Saudi National Day](https://www.figma.com/community/file/1542530337501214682)
+- [Saudi Founding Day](https://www.figma.com/community/file/1603323803149315509)
+
+Changes: rebuilt in React, English and dark mode added, photos cropped and compressed.
+
+The palm and swords emblem and the National Day, Founding Day, Ehsan, and Year of AI marks belong to
+their owners. CC BY doesn't grant trademark rights, so replace them, or get permission, before you
+publish a real site.
 
 ## Credits
 
