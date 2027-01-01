@@ -33,9 +33,13 @@ classes for page layout. Each section matches its Figma frame at 1440px and 430p
 
 Each template lives at its own path under the locale:
 
-| Template  | Arabic     | English    |
-| --------- | ---------- | ---------- |
-| Home page | `/ar/home` | `/en/home` |
+| Template               | Arabic                     | English                    |
+| ---------------------- | -------------------------- | -------------------------- |
+| Home page              | `/ar/home`                 | `/en/home`                 |
+| Founding Day, heritage | `/ar/founding-day`         | `/en/founding-day`         |
+| Founding Day, color    | `/ar/founding-day-color`   | `/en/founding-day-color`   |
+| Founding Day, knights  | `/ar/founding-day-knights` | `/en/founding-day-knights` |
+| Founding Day, palace   | `/ar/founding-day-palace`  | `/en/founding-day-palace`  |
 
 You can use the repo in any of the following ways:
 
@@ -114,8 +118,8 @@ src/
   assets/     inline SVG icons and the logo placeholders
   hooks/      media-query hook
   i18n/       locale helpers and the typed copy dictionary (en, ar)
-  pages/      the template gallery, HomePage, NationalDayPage, and NotFoundPage
-  sections/   one component per section, plus national-day/ for the seasonal layer
+  pages/      the template gallery, and one page per template
+  sections/   one component per section, plus national-day/ and founding-day/ for the seasonal layers
   styles/     globals.css, the Tailwind entry
 public/images/  the template's exported assets
 docs/reference/ Figma renders of the English frames at 1440 and 430
@@ -143,6 +147,13 @@ and the Arabic mobile frame `72:46744`, with the image hero and the dark green f
 At 1440px and 430px, every Arabic section lands on its frame's height and offset. The English page
 mirrors its frames except where Chromium sets a placeholder string a few pixels wider than Figma
 does, which makes a few English cards one line taller.
+
+The Founding Day pages follow the
+[Saudi Founding Day](https://www.figma.com/community/file/1603323803149315509/saudi-founding-day)
+file, published by the DGA under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The
+photos are cropped and compressed. The DGA file covers Arabic in light mode, and a mobile frame for
+the heritage design only. The English pages, dark mode, and the other mobile layouts are this repo's
+own.
 
 ## Known limitations
 

@@ -180,7 +180,7 @@ const en = {
     },
     mobileColumn: ['social', 'accessibility'] as ('social' | 'accessibility')[],
     legalLinks: ['Sitemap', 'RSS', 'Mobile App'],
-    caption: 'All Right Reserved For Digital Government Authority © 2026',
+    caption: 'All Right Reserved For Digital Government Authority © 2027',
     developedBy: {
       prefix: 'Developed and maintained by ',
       author: 'DevDhaif',
@@ -188,6 +188,7 @@ const en = {
       infix: ' using ',
       library: '@dev-dga',
       libraryUrl: 'https://dev-dga-hub.vercel.app',
+      placeholder: '[insert the name of the entity]',
     },
     lastModified: 'Last Modified Date: 04/12/2026',
     aiLogo: 'Year of Artificial Intelligence',
@@ -258,6 +259,27 @@ const en = {
       },
     },
   },
+  foundingDay: {
+    logoAlt: 'Saudi Founding Day',
+    hero: {
+      label: 'Founding Day hero carousel',
+      slideLabel: 'Go to slide {n}',
+      title: 'The Day We Began',
+      tagline: 'A founding we take pride in, a future we build',
+      description:
+        'Founding Day is a national project that reconnects society with its roots through a historical journey of shared culture and Saudi diversity. The campaign links the past to the present in a contemporary spirit, and highlights three centuries of history since Imam Muhammad bin Saud founded the state in 1727.',
+      cta: 'Founding Day platform',
+      ehsan: 'Ehsan, the national platform for charitable work',
+      photos: {
+        man: 'A man in traditional dress on a stone terrace',
+        fort: 'A mud-brick fort on a sandstone hill',
+        henna: 'Henna being placed in a child’s palm',
+        riders: 'Riders in traditional dress on horseback',
+        walls: 'A man looking out from a white mud-brick parapet',
+        palms: 'A mud-brick palace behind palm trees',
+      },
+    },
+  },
   templates: {
     eyebrow: 'dev-dga templates',
     title: 'Platforms Code templates',
@@ -276,6 +298,29 @@ const en = {
         description:
           'The same page under the National Day brand layer, with a six-card hero deck that steps through the campaign themes.',
         tags: ['Arabic and English', 'National Day identity', 'Animated hero'],
+      },
+      foundingDay: {
+        name: 'Saudi Founding Day, heritage',
+        description:
+          'The home page with the Founding Day identity: four heritage photos in sepia, pattern dividers, and a dark brown footer.',
+        tags: ['Arabic and English', 'Founding Day identity', 'Four photos'],
+      },
+      foundingDayColor: {
+        name: 'Saudi Founding Day, color',
+        description: 'The heritage design with four photos in full color.',
+        tags: ['Arabic and English', 'Founding Day identity', 'Full color'],
+      },
+      foundingDayKnights: {
+        name: 'Saudi Founding Day, knights',
+        description:
+          'Riders over a beige skyline, a patterned services section, an Ehsan button, and a beige footer.',
+        tags: ['Arabic and English', 'Founding Day identity', 'Beige'],
+      },
+      foundingDayPalace: {
+        name: 'Saudi Founding Day, palace',
+        description:
+          'A mud-brick palace on a black hero, with palm, horse, and cup dividers and a white footer.',
+        tags: ['Arabic and English', 'Founding Day identity', 'Black and white'],
       },
       service: {
         name: 'Service page',
@@ -432,15 +477,15 @@ const ar: Copy = {
       title: 'عنوان البطاقة',
       description: 'نص إضافي لمحتوى البطاقة',
       tags: ['وسم', 'وسم', 'وسم'],
-      secondary: 'إجراء ثانوي',
-      primary: 'إجراء',
+      secondary: 'اجراء ثانوي',
+      primary: 'اجراء',
     },
     count: 12,
     mobileCount: 4,
     mobileAction: 'md',
   },
   news: {
-    title: 'قسم الأخبار والمقالات',
+    title: 'قسم الاخبار والمقالات',
     description: 'هنا يمكنك إضافة وصف مختصر حول الغرض من البوابة.',
     viewAll: 'عرض الكل',
     label: 'عرض الأخبار الدوّار',
@@ -518,7 +563,7 @@ const ar: Copy = {
     },
     mobileColumn: ['accessibility', 'social'],
     legalLinks: ['خريطة الموقع', 'RSS', 'تطبيق الجوال'],
-    caption: 'جميع الحقوق محفوظة لهيئة الحكومة الرقمية © 2026',
+    caption: 'جميع الحقوق محفوظة لهيئة الحكومة الرقمية © 2027',
     developedBy: {
       prefix: 'تم تطويره وصيانته بواسطة ',
       author: 'DevDhaif',
@@ -526,6 +571,7 @@ const ar: Copy = {
       infix: ' باستخدام ',
       library: '@dev-dga',
       libraryUrl: 'https://dev-dga-hub.vercel.app',
+      placeholder: '[أدخل اسم الجهة]',
     },
     lastModified: 'تاريخ آخر تعديل: 04/12/2026',
     aiLogo: 'عام الذكاء الاصطناعي',
@@ -596,6 +642,27 @@ const ar: Copy = {
       },
     },
   },
+  foundingDay: {
+    logoAlt: 'يوم التأسيس السعودي',
+    hero: {
+      label: 'شريط يوم التأسيس',
+      slideLabel: 'الانتقال إلى الشريحة {n}',
+      title: 'يوم بدينا',
+      tagline: 'تأسيس نعتز به، ومستقبل نصنعه',
+      description:
+        'يوم التأسيس مشروع وطني يعيد ربط المجتمع بجذوره، ويجسد عمق الانتماء من خلال رحلة تاريخية تعكس الثقافة المشتركة والتنوع السعودي. وتسعى الحملة إلى وصل الماضي بالحاضر بروح معاصرة، وتسليط الضوء على ثلاثة قرون من التاريخ منذ تأسيس الدولة على يد الإمام محمد بن سعود عام 1727م.',
+      cta: 'منصة يوم التأسيس',
+      ehsan: 'إحسان، المنصة الوطنية للعمل الخيري',
+      photos: {
+        man: 'رجل بالزي التقليدي على مدرج حجري',
+        fort: 'حصن طيني فوق تل صخري',
+        henna: 'حناء توضع في كف طفلة',
+        riders: 'فرسان بالزي التقليدي على خيولهم',
+        walls: 'رجل يطل من شرفة طينية بيضاء',
+        palms: 'قصر طيني خلف أشجار النخيل',
+      },
+    },
+  },
   templates: {
     eyebrow: 'قوالب dev-dga',
     title: 'قوالب كود المنصات',
@@ -614,6 +681,27 @@ const ar: Copy = {
         description:
           'الصفحة نفسها بهوية اليوم الوطني، مع واجهة من ست بطاقات تتنقل بين محاور الحملة.',
         tags: ['عربي وإنجليزي', 'هوية اليوم الوطني', 'واجهة متحركة'],
+      },
+      foundingDay: {
+        name: 'يوم التأسيس: التراثي',
+        description:
+          'الصفحة الرئيسية بهوية يوم التأسيس: أربع صور تراثية بلون بني، وفواصل بنقوش تراثية، وتذييل داكن.',
+        tags: ['عربي وإنجليزي', 'هوية يوم التأسيس', 'أربع صور'],
+      },
+      foundingDayColor: {
+        name: 'يوم التأسيس: الملون',
+        description: 'التصميم التراثي نفسه، بأربع صور في ألوانها الطبيعية.',
+        tags: ['عربي وإنجليزي', 'هوية يوم التأسيس', 'صور ملونة'],
+      },
+      foundingDayKnights: {
+        name: 'يوم التأسيس: الفرسان',
+        description: 'فرسان على خلفية بيج، وقسم خدمات بنقوش تراثية، وزر إحسان، وتذييل بيج.',
+        tags: ['عربي وإنجليزي', 'هوية يوم التأسيس', 'بيج'],
+      },
+      foundingDayPalace: {
+        name: 'يوم التأسيس: القصر',
+        description: 'قصر طيني على واجهة سوداء، مع فواصل من النخيل والخيول والفناجين، وتذييل أبيض.',
+        tags: ['عربي وإنجليزي', 'هوية يوم التأسيس', 'أسود وأبيض'],
       },
       service: {
         name: 'صفحة الخدمة',

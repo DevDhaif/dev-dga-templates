@@ -5,6 +5,7 @@ import { ContactPage } from '@/pages/contact/ContactPage';
 import { ContentPage } from '@/pages/content/ContentPage';
 import { FaqPage } from '@/pages/faq/FaqPage';
 import { FormPage } from '@/pages/form/FormPage';
+import { FoundingDayPage } from '@/pages/founding-day/FoundingDayPage';
 import { HelpPage } from '@/pages/help/HelpPage';
 import { HomePage } from '@/pages/home/HomePage';
 import { NationalDayPage } from '@/pages/national-day/NationalDayPage';
@@ -24,6 +25,10 @@ export const router = createBrowserRouter([
       { index: true, element: <TemplatesPage /> },
       { path: 'home', element: <HomePage /> },
       { path: 'national-day', element: <NationalDayPage /> },
+      { path: 'founding-day', element: <FoundingDayPage variant="heritage" /> },
+      { path: 'founding-day-color', element: <FoundingDayPage variant="color" /> },
+      { path: 'founding-day-knights', element: <FoundingDayPage variant="knights" /> },
+      { path: 'founding-day-palace', element: <FoundingDayPage variant="palace" /> },
       { path: 'service', element: <ServicePage /> },
       { path: 'about', element: <AboutPage /> },
       { path: 'content', element: <ContentPage /> },

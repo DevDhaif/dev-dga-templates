@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import {
   Button,
   Card,
@@ -18,10 +19,44 @@ import { fill } from '@/i18n/format';
 import { useCopy, useLocale } from '@/i18n/locale-context';
 import { pageCopy } from '@/i18n/pages/shared';
 import { SectionHead } from './SectionHead';
+import { SlidePeeks } from './SlidePeeks';
 
 const TAG_VARIANTS = ['success-subtle', 'info-subtle', 'secondary-subtle'] as const;
 
-export function ServicesSection() {
+function ServiceCard() {
+  const c = useCopy().services.card;
+  return (
+    <Card className="h-full">
+      <CardHeader>
+        <CardIcon featured>
+          <CheckCircleIcon />
+        </CardIcon>
+        <CardTitle>{c.title}</CardTitle>
+        <CardDescription>{c.description}</CardDescription>
+      </CardHeader>
+      <div className="flex flex-wrap gap-2 rtl:flex-row-reverse rtl:justify-end">
+        {c.tags.map((tag, t) => (
+          <Tag key={t} variant={TAG_VARIANTS[t] ?? 'default'} shape="squared">
+            {tag}
+          </Tag>
+        ))}
+      </div>
+      <CardFooter className="mt-auto">
+        <Button variant="outline" size="lg">
+          {c.secondary}
+        </Button>
+        <Button size="lg">{c.primary}</Button>
+      </CardFooter>
+    </Card>
+  );
+}
+
+interface ServicesSectionProps {
+  icon?: ReactNode;
+  mobileAction?: 'md' | 'lg';
+}
+
+export function ServicesSection({ icon, mobileAction }: ServicesSectionProps) {
   const c = useCopy().services;
   const ui = pageCopy[useLocale().locale];
   const mobile = useIsMobile();
@@ -35,9 +70,10 @@ export function ServicesSection() {
         <SectionHead
           id="hp-services-title"
           title={c.title}
+          icon={icon}
           description={c.description}
           action={
-            <Button variant="outline" size={mobile ? c.mobileAction : 'lg'}>
+            <Button variant="outline" size={mobile ? (mobileAction ?? c.mobileAction) : 'lg'}>
               {c.viewAll}
             </Button>
           }
@@ -60,31 +96,14 @@ export function ServicesSection() {
             {cards.map((i) => (
               <CarouselSlide
                 key={i}
+                className="relative"
                 aria-roledescription={ui.slide}
                 aria-label={fill(ui.slideOf, { n: i + 1, m: cards.length })}
               >
-                <Card className="h-full">
-                  <CardHeader>
-                    <CardIcon featured>
-                      <CheckCircleIcon />
-                    </CardIcon>
-                    <CardTitle>{c.card.title}</CardTitle>
-                    <CardDescription>{c.card.description}</CardDescription>
-                  </CardHeader>
-                  <div className="flex flex-wrap gap-2">
-                    {c.card.tags.map((tag, t) => (
-                      <Tag key={t} variant={TAG_VARIANTS[t] ?? 'default'} shape="squared">
-                        {tag}
-                      </Tag>
-                    ))}
-                  </div>
-                  <CardFooter className="mt-auto">
-                    <Button variant="outline" size="lg">
-                      {c.card.secondary}
-                    </Button>
-                    <Button size="lg">{c.card.primary}</Button>
-                  </CardFooter>
-                </Card>
+                <ServiceCard />
+                <SlidePeeks index={i} count={cards.length}>
+                  <ServiceCard />
+                </SlidePeeks>
               </CarouselSlide>
             ))}
           </CarouselViewport>
